@@ -209,3 +209,13 @@ html { background: transparent !important; }
 
 /* Role line under the name on the home page */
 .hero-center .hero-role { display: block; font-size: 1.1em; font-weight: 600; opacity: .9; margin: -.4em 0 .8em; letter-spacing: .3px; }
+
+/* Bottom navigation buttons on inner pages (top menu removed) */
+.bottom-nav {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem;
+  max-width: $max-width; margin: 2.5rem auto 2rem; padding: 0 1rem;
+}
+.bottom-nav .btn { margin: 0; }
+.bottom-nav .btn.is-current { background: rgba(255,255,255,.2); }
+/* no masthead any more: give pages some top breathing room */
+#main { margin-top: 2.5rem; }

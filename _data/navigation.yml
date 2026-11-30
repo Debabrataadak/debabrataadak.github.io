@@ -1,14 +1,14 @@
-# Top menu
+# Navigation buttons shown at the bottom of inner pages (see _includes/after-content.html)
 main:
-  - title: "Home"
-    url: /
   - title: "Research"
     url: /research/
   - title: "Publications"
     url: /publications/
-  - title: "Codes & Data"
-    url: /codes/
-  - title: "Conferences"
-    url: /talks/
+  - title: "CV"
+    url: "https://drive.google.com/open?id=1WG_C5cdYbR0LDsHryPtNj8D2UeXW0bY_"
+    external: true
+  - title: "GitHub"
+    url: "https://github.com/Debabrataadak"
+    external: true
   - title: "Contact"
     url: /contact/
