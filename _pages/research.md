@@ -38,7 +38,7 @@ Cross-correlations of the CMB with 21-cm and large-scale structure · Machine le
 
 - **Ph.D. (2022):** *Foreground challenge to the quest for primordial B-modes in CMB polarization*,
   supervised by [Prof. Tarun Souradeep](https://sites.google.com/view/tarun-souradeep/home) and
-  [Dr. Tuhin Ghosh](https://www.niser.ac.in/users/tghosh)
+  [Dr. Tuhin Ghosh](https://niser.ac.in/profile/tghosh)
 - **M.Sc. (2015):** *Dark matter self-interaction with dark force and gravity*, supervised by Prof. Kaushik Bhattacharya
 
 ### Fellowships & awards
@@ -52,6 +52,7 @@ Cross-correlations of the CMB with 21-cm and large-scale structure · Machine le
 
 - **LiteBIRD** (2023 –): JAXA's space mission to observe CMB polarisation
 - **QUIJOTE** (2023 –): low-frequency CMB polarisation experiment in Tenerife
+- **FOSSIL** (2025 –): proposed experiment to measure tiny departures of the CMB spectrum from a perfect blackbody
 - **CMB-Bhārat** (2018 –): Indian consortium proposing the ECHO CMB space mission to ISRO
 
 ### Computing
