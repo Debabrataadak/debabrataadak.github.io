@@ -1,0 +1,211 @@
+---
+# Let Jekyll process Liquid in SCSS
+---
+
+@charset "utf-8";
+
+/* ------------------------------------------------------------
+   Load skin FIRST, set overrides, then import core.
+------------------------------------------------------------- */
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'dark' }}";
+
+/* ---- Variable overrides (must be BEFORE core import) ---- */
+$content-width: 980px;     /* central text column */
+$max-width: 1200px;        /* wrapper cap */
+$doc-font-size: 17px;
+$border-radius: 14px;
+
+@import "minimal-mistakes";
+
+/* =========================
+   Global look & feel
+   ========================= */
+html, body { min-height: 100%; height: 100%; }
+body {
+  /* deep-space gradient with faint warm/cool CMB-like glows */
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(214, 110, 60, .22), transparent 55%),
+    radial-gradient(ellipse at 85% 75%, rgba(60, 120, 214, .25), transparent 55%),
+    radial-gradient(ellipse at 50% 110%, rgba(140, 70, 180, .18), transparent 60%),
+    linear-gradient(160deg, #070b16 0%, #0d1424 50%, #080a12 100%);
+  background-attachment: fixed;
+  background-color: #080a12;
+  color: #e9ecf1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Center wrapper and constrain width */
+.wrapper { max-width: $max-width; margin-left: auto; margin-right: auto; }
+
+/* Masthead cleanup */
+.masthead, .greedy-nav {
+  background: rgba(0,0,0,0) !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  box-shadow: none !important;
+}
+.masthead__inner-wrap > .site-title, .site-title { display: none !important; }
+
+/* Type + links */
+.page h1, .page h2, .page h3 { letter-spacing: .2px; text-rendering: optimizeLegibility; }
+.page a { transition: color .15s ease, text-decoration-color .15s ease; text-decoration: none; }
+.page a:hover { text-decoration: underline; text-decoration-color: rgba(255,255,255,.5); }
+
+/* Buttons */
+.btn, .btn--primary, .btn--inverse, .btn--large {
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,.18);
+  box-shadow: 0 4px 12px rgba(0,0,0,.25);
+  transition: transform .08s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.btn:hover { transform: translateY(-1px); box-shadow: 0 8px 18px rgba(0,0,0,.28); }
+.btn--primary { background: rgba(255,255,255,.08); }
+.btn--primary:hover { background: rgba(255,255,255,.14); }
+
+/* Remove default hero film and slabs */
+.page__hero--overlay, .page__hero--overlay .wrapper { background: transparent !important; }
+.page__hero--overlay::before { background: none !important; }
+.page, .layout--single .page, .layout--splash .page, .archive, .page__content { background: transparent !important; }
+
+/* Content cards on inner pages */
+.layout--single .page .page__inner-wrap,
+.archive > .page .page__inner-wrap {
+  background: rgba(0,0,0,.24);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.28);
+  padding: 1.25rem 1.5rem;
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
+/* Sidebar glass */
+.sidebar, .sidebar .sidebar__inner, .author__content, .author__urls-wrapper {
+  background: rgba(0,0,0,.18) !important;
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.22) !important;
+}
+
+/* Footer */
+.page__footer { background: rgba(0,0,0,.35); border-top: 1px solid rgba(255,255,255,.06); }
+
+/* Fill viewport, remove bottom gap */
+.initial-content { flex: 1 0 auto; }
+.page__footer { flex-shrink: 0; margin: 0; }
+.page, .page__content { margin-bottom: 0 !important; }
+html { background: transparent !important; }
+
+/* ============================================================
+   SPLASH HERO — centered, vertical stack with top avatar
+   ============================================================ */
+
+/* Neutralize MM utility that floats images right */
+.page__hero--overlay .align-right,
+.page__hero .align-right { float: none !important; display: block !important; margin: 0 auto 1rem auto !important; }
+
+/* Collapse default 2-col layout inside hero */
+.page__hero--overlay .wrapper,
+.page__hero .wrapper,
+.page__hero--overlay .grid,
+.page__hero .grid {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: center !important;
+  gap: 1rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.page__hero--overlay .grid__item,
+.page__hero .grid__item { width: 100% !important; max-width: none !important; float: none !important; display: block !important; }
+
+/* If excerpt used an inline row flex, flip it to column */
+.page__hero--overlay .page__lead > div,
+.page__hero .page__lead > div { display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; gap: 1rem !important; margin-top: 0 !important; }
+
+/* Constrain title/lead for readability */
+.page__hero--overlay .page__title,
+.page__hero--overlay .page__lead,
+.page__hero .page__title,
+.page__hero .page__lead { max-width: 800px; margin-left: auto; margin-right: auto; }
+
+/* Helper wrapper */
+.hero-center { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1rem; }
+
+/* ============================================================
+   IMPORTANT: keep institute links inline (no forced line breaks)
+   ============================================================ */
+.page__hero--overlay .page__lead a,
+.layout--splash .page__lead a,
+.page__hero .page__lead a,
+.hero-center p a {
+  display: inline !important;
+  width: auto !important;
+  white-space: normal !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  vertical-align: baseline !important;
+}
+
+/* Slightly bigger, but snap to fixed px at common breakpoints */
+.hero-center .author__avatar,
+.page__hero--overlay .author__avatar,
+.page__hero .author__avatar,
+.page__hero--overlay .page__lead img.author__avatar,
+.page__hero .page__lead img.author__avatar {
+  width:  clamp(180px, 14vw, 320px) !important;
+  height: clamp(180px, 14vw, 320px) !important;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 100% !important;
+  box-shadow: 0 12px 30px rgba(0,0,0,.35);
+  border: 2px solid rgba(255,255,255,.18);
+}
+
+/* Snap points to avoid fractional resampling at typical widths */
+@media (min-width: 900px) and (max-width: 1199.98px) {
+  .hero-center .author__avatar,
+  .page__hero--overlay .author__avatar,
+  .page__hero .author__avatar,
+  .page__hero--overlay .page__lead img.author__avatar,
+  .page__hero .page__lead img.author__avatar {
+    width: 240px !important;
+    height: 240px !important;
+  }
+}
+@media (min-width: 1200px) {
+  .hero-center .author__avatar,
+  .page__hero--overlay .author__avatar,
+  .page__hero .author__avatar,
+  .page__hero--overlay .page__lead img.author__avatar,
+  .page__hero .page__lead img.author__avatar {
+    width: 280px !important; /* your larger cap */
+    height: 280px !important;
+  }
+}
+
+
+/* =========================
+   Centralized content everywhere
+   ========================= */
+.page .page__inner-wrap { max-width: $content-width; margin-left: auto; margin-right: auto; }
+
+/* Minimal archive look */
+.archive__item, .archive__item-teaser { background: transparent !important; box-shadow: none !important; border: 0 !important; }
+.archive__item-title { text-align: left; }
+
+/* =========================
+   Responsive tweaks
+   ========================= */
+@media (max-width: 768px) { body { background-attachment: scroll; } }
+@media (min-width: 1100px) { .page .page__inner-wrap { padding: 1.75rem 2rem; } }
+
+
+/* Role line under the name on the home page */
+.hero-center .hero-role { display: block; font-size: 1.1em; font-weight: 600; opacity: .9; margin: -.4em 0 .8em; letter-spacing: .3px; }

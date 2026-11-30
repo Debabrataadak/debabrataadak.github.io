@@ -1,0 +1,14 @@
+# Top menu
+main:
+  - title: "Home"
+    url: /
+  - title: "Research"
+    url: /research/
+  - title: "Publications"
+    url: /publications/
+  - title: "Codes & Data"
+    url: /codes/
+  - title: "Conferences"
+    url: /talks/
+  - title: "Contact"
+    url: /contact/

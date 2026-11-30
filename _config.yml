@@ -1,0 +1,114 @@
+remote_theme: "mmistakes/minimal-mistakes@4.24.0"
+minimal_mistakes_skin: "dark"
+
+title: ""  # keeps the name out of the top nav bar
+title_separator: "-"
+name: ""   # Also blank to avoid default fallback
+description: "Postdoctoral researcher at the IAC working on CMB foregrounds, component separation, Bayesian inference and cosmic birefringence"
+url: "https://debabrataadak.github.io"
+baseurl: ""  # Required for GitHub user site
+repository: "Debabrataadak/debabrataadak.github.io"
+
+author:
+  name: "Debabrata Adak"
+  avatar: "/assets/images/profile.jpg"
+  bio: "Postdoc at IAC working on CMB foregrounds, component separation and cosmic birefringence."
+  location: "Tenerife, Spain"
+  links:
+    - label: "ORCID"
+      icon: "fab fa-orcid"
+      url: "https://orcid.org/0000-0002-9182-7358"
+    - label: "NASA ADS"
+      icon: "fas fa-book"
+      url: "https://ui.adsabs.harvard.edu/search/q=docs%28library%2FoI8fDWU5RgmXjvld9Vzj-Q%29&sort=date%20desc%2C%20bibcode%20desc&p_=0"
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/Debabrataadak"
+
+markdown: kramdown
+theme: null
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-include-cache
+  - jekyll-remote-theme
+
+include:
+  - _pages
+  - sitemap.xml  # ✅ Ensure sitemap is included in the build
+
+permalink: /:categories/:title/
+paginate: 5
+paginate_path: /page:num/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: false
+      share: true
+      related: true
+
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+  # ✅ Force sitemap inclusion for all content
+  - scope:
+      path: ""
+    values:
+      sitemap: true
+
+social:
+  type: "Person"
+  name: "Debabrata Adak"
+  links:
+    - "https://orcid.org/0000-0002-9182-7358"
+    - "https://ui.adsabs.harvard.edu/search/q=docs%28library%2FoI8fDWU5RgmXjvld9Vzj-Q%29&sort=date%20desc%2C%20bibcode%20desc&p_=0"
+
+search: false
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  toc_levels: 1..6
+
+nav:
+  - title: "Home"
+    url: /
+  - title: "Research"
+    url: /research/
+  - title: "Publications"
+    url: /publications/
+  - title: "Codes & Data"
+    url: /codes/
+  - title: "Conferences"
+    url: /talks/
+  - title: "Contact"
+    url: /contact/
+
+exclude:
+  - CHANGELOG.md
+  - test
+  - screenshot.png
+  - screenshot-layouts.png
+  - Rakefile
+  - package.json
+  - package-lock.json
+  - minimal-mistakes-jekyll.gemspec
+  - staticman.yml
+  - LICENSE
+  - README.md
+  - Gemfile
+  - vendor
