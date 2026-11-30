@@ -32,7 +32,7 @@ Cross-correlations of the CMB with 21-cm and large-scale structure · Machine le
 | Jul 2022 – Sep 2023 | Postdoctoral Fellow, [IMSc](https://www.imsc.res.in/), Chennai (with [Dr. Dhiraj Kumar Hazra](https://www.imsc.res.in/dhiraj_kumar_hazra)) |
 | 2015 – 2022 | Ph.D., [IUCAA](https://www.iucaa.in/), Pune |
 | 2013 – 2015 | M.Sc. in Physics, [IIT Kanpur](https://www.iitk.ac.in/) |
-| 2010 – 2013 | B.Sc., [Jadavpur University](http://www.jaduniv.edu.in/), Kolkata (First class with distinction) |
+| 2010 – 2013 | B.Sc., [Jadavpur University](http://www.jaduniv.edu.in/), Kolkata |
 
 ### Theses
 
