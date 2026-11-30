@@ -10,6 +10,8 @@ header:
       url: /research/
     - label: "Publications"
       url: /publications/
+    - label: "Codes & Data"
+      url: /codes/
     - label: "CV"
       url: "https://drive.google.com/open?id=1WG_C5cdYbR0LDsHryPtNj8D2UeXW0bY_"
       target: "_blank"

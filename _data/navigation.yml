@@ -4,6 +4,8 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
+  - title: "Codes & Data"
+    url: /codes/
   - title: "CV"
     url: "https://drive.google.com/open?id=1WG_C5cdYbR0LDsHryPtNj8D2UeXW0bY_"
     external: true
