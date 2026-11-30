@@ -219,3 +219,8 @@ html { background: transparent !important; }
 .bottom-nav .btn.is-current { background: rgba(255,255,255,.2); }
 /* no masthead any more: give pages some top breathing room */
 #main { margin-top: 2.5rem; }
+
+/* Use the full width for page content: the theme reserves a 300px right column
+   for a table of contents, which these pages don't use. */
+.layout--single .page { padding-right: 0 !important; }
+.layout--single .page .page__inner-wrap { max-width: none !important; width: 100%; }

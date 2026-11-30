@@ -32,7 +32,7 @@ excerpt: >
     <p>
       Hi, I'm Debabrata! I study the oldest light in the Universe, the Cosmic Microwave Background, to ask three big
       questions: How did the Universe begin? Is it mirror-symmetric? Did the first atoms form the way we think?
-      I search CMB polarization for gravitational waves from inflation, for a tiny twist in the light that could reveal
+      I search for imprints of gravitational waves from inflation in CMB polarisation, for a tiny twist in the light that could reveal
       an ultralight axion-like particle (cosmic birefringence), and for clues in how recombination unfolded that might
       ease the Hubble tension. All of these signals hide behind the glow of our own Milky Way, so a big part of my work
       is clearing that foreground fog. I'm a member of the LiteBIRD, QUIJOTE and FOSSIL collaborations. Before joining the IAC
