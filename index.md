@@ -13,7 +13,7 @@ header:
     - label: "Codes & Data"
       url: /codes/
     - label: "CV"
-      url: "https://drive.google.com/open?id=1WG_C5cdYbR0LDsHryPtNj8D2UeXW0bY_"
+      url: /assets/files/Debabrata_Adak_CV.pdf
       target: "_blank"
     - label: "GitHub"
       url: https://github.com/Debabrataadak

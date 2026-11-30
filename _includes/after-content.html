@@ -2,7 +2,7 @@
 <nav class="bottom-nav" aria-label="Site navigation">
   {% for link in site.data.navigation.main %}
     {% if link.external %}
-      <a class="btn btn--primary" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.title }}</a>
+      <a class="btn btn--primary" href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ link.title }}</a>
     {% else %}
       <a class="btn btn--primary{% if page.url == link.url %} is-current{% endif %}" href="{{ link.url | relative_url }}">{{ link.title }}</a>
     {% endif %}
