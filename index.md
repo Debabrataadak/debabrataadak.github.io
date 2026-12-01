@@ -1,5 +1,7 @@
 ---
 title: ""
+seo_title: "Debabrata Adak · Cosmologist at the IAC, Tenerife"
+description: "Debabrata Adak, postdoctoral fellow at the Instituto de Astrofísica de Canarias (IAC), Tenerife. Research on the Cosmic Microwave Background: inflation, cosmic birefringence, recombination and Galactic foregrounds."
 layout: splash
 permalink: /
 header:
