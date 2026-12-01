@@ -13,4 +13,4 @@ You can reach me at:
 - 🔗 [Google Scholar](https://scholar.google.com/citations?user=sRzvLeQAAAAJ&hl=en)
 - 🔗 [NASA/ADS library](https://ui.adsabs.harvard.edu/search/q=docs%28library%2FoI8fDWU5RgmXjvld9Vzj-Q%29&sort=date%20desc%2C%20bibcode%20desc&p_=0)
 - 💻 [GitHub](https://github.com/Debabrataadak)
-- 📄 [CV](/assets/files/Debabrata_Adak_CV.pdf)
+- 📄 [CV](/assets/files/Debabrata_Adak_CV_2026.pdf)

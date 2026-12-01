@@ -13,7 +13,7 @@ header:
     - label: "Codes & Data"
       url: /codes/
     - label: "CV"
-      url: /assets/files/Debabrata_Adak_CV.pdf
+      url: /assets/files/Debabrata_Adak_CV_2026.pdf
       target: "_blank"
     - label: "GitHub"
       url: https://github.com/Debabrataadak
