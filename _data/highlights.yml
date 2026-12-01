@@ -33,11 +33,11 @@
 - tag: "Machine learning"
   title: "Deep Needlet: a neural network that cleans the sky"
   image: /assets/images/highlights/needlet.webp
-  alt: "Full-sky CMB map recovered from Planck data with the Deep Needlet network"
+  alt: "Full-sky CMB temperature anisotropy map recovered from Planck data with the Deep Needlet network"
   text: >-
     A convolutional neural network working on spherical wavelets (needlets) removes the non-Gaussian
     Galactic contamination that linear methods miss, leaving smaller residuals than the standard NILC
-    method in simulations. Shown: the CMB recovered from Planck data.
+    method in simulations. Shown: the CMB temperature anisotropy map recovered from Planck data using Deep Needlet.
   ref: "Adak 2025, JCAP 08, 058"
   links:
     - label: "JCAP"
