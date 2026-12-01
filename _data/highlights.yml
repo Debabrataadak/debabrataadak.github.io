@@ -19,12 +19,12 @@
 - tag: "Recombination"
   title: "Timing the birth of atoms with Rayleigh scattering"
   image: /assets/images/highlights/rayleigh.webp
-  alt: "Visibility functions for Thomson and Rayleigh scattering at 321 and 799 GHz"
+  alt: "Improvement in PICO error bars on cosmological parameters and the electron mass when the Rayleigh scattering signal is added"
   text: >-
     As the first atoms form they scatter CMB photons, more strongly at higher frequencies, so
-    high-frequency light decouples slightly later. Future experiments can use this as a stopwatch for
-    recombination, sharpening tests of a varying electron mass or fine-structure constant, which are
-    proposed solutions to the Hubble tension.
+    high-frequency light decouples slightly later. Adding this Rayleigh signal to the primary CMB, an
+    experiment like PICO would shrink the error bars on a varying electron mass and on H<sub>0</sub>
+    by about 30%, sharpening a proposed solution to the Hubble tension.
   ref: "Adak et al. 2026, submitted to JCAP"
   links:
     - label: "arXiv:2611.17209"

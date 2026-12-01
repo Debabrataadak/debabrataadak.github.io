@@ -202,8 +202,8 @@ html { background: transparent !important; }
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background:
-    linear-gradient(180deg, rgba(4, 7, 18, .40) 0%, rgba(4, 7, 18, .62) 60%, rgba(4, 7, 18, .78) 100%),
-    url("{{ '/assets/images/cmb-sky-bg.jpg' | relative_url }}") center / cover no-repeat;
+    linear-gradient(180deg, rgba(0, 0, 0, .25) 0%, rgba(0, 0, 0, .45) 60%, rgba(0, 0, 0, .65) 100%),
+    url("{{ '/assets/images/planck-foregrounds-bg.jpg' | relative_url }}") center / cover no-repeat #000;
 }
 @media (min-width: 1100px) { .page .page__inner-wrap { padding: 1.75rem 2rem; } }
 
@@ -231,28 +231,6 @@ body::before {
    CMB look: full-sky map glowing behind the home-page photo
    ========================================================= */
 .hero-center { position: relative; isolation: isolate; }
-.hero-center::before {
-  content: "";
-  position: absolute; z-index: -1;
-  top: -30px; left: 50%; transform: translateX(-50%);
-  width: min(980px, 96vw); aspect-ratio: 2 / 1;
-  background: url("{{ '/assets/images/cmb-fullsky.webp' | relative_url }}") center / contain no-repeat;
-  opacity: .5;
-  -webkit-mask-image: radial-gradient(ellipse at center, #000 35%, transparent 72%);
-          mask-image: radial-gradient(ellipse at center, #000 35%, transparent 72%);
-  animation: cmb-drift 40s ease-in-out infinite alternate;
-}
-@keyframes cmb-drift { from { transform: translateX(-50%) scale(1); } to { transform: translateX(-50%) scale(1.06); } }
-@media (prefers-reduced-motion: reduce) { .hero-center::before { animation: none; } }
-.hero-center h1 { text-shadow: 0 2px 18px rgba(0,0,0,.65); }
-.hero-center p, .hero-center .hero-role { text-shadow: 0 1px 10px rgba(0,0,0,.7); }
-
-/* Inner-page cards: a bit more opaque now that the background is busier */
-.layout--single .page .page__inner-wrap,
-.archive > .page .page__inner-wrap {
-  background: rgba(6, 10, 24, .74) !important;
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-}
 /* Sidebar: one clean card instead of three nested boxes */
 .layout--single .sidebar {
   background: rgba(6, 10, 24, .74) !important; border: 1px solid rgba(255,255,255,.08) !important;

@@ -130,9 +130,6 @@ author_profile: true
 
 ## In preparation
 
-1. **Constraints on the mass of an axion-like field from the shape of the ACT DR6 *EB* and *TB* power spectra**  
-   **Debabrata Adak**
-
 1. **LiteBIRD science goals and forecasts: Foreground modeling and component separation (for CMB B-modes)**  
    LiteBIRD collaboration (one of the lead authors)
 
