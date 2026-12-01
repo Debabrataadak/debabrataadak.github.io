@@ -50,7 +50,7 @@
   image: /assets/images/highlights/synchrotron.webp
   alt: "Synchrotron spectral index map from QUIJOTE MFI, WMAP and Planck"
   text: >-
-    Combining QUIJOTE's 10–40 GHz maps from Tenerife with WMAP and Planck in a semi-blind
+    Combining QUIJOTE's 10–40 GHz maps with WMAP and Planck in a semi-blind
     component-separation method, I measured how the spectrum of synchrotron emission from cosmic-ray
     electrons varies across the sky.
   ref: "Adak et al. 2026, A&A 707, A282"
