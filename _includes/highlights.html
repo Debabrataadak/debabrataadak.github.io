@@ -1,0 +1,35 @@
+<section class="highlights" aria-labelledby="highlights-title">
+  <p class="hl-kicker">Selected work</p>
+  <h2 id="highlights-title" class="hl-heading">Research highlights</h2>
+  <p class="hl-sub">A few results I am proud of, from new physics in CMB polarisation to the Galaxy that hides it.</p>
+
+  <div class="hl-grid">
+    {% for h in site.data.highlights %}
+    <article class="hl-card">
+      <a class="hl-fig" href="{{ h.image | relative_url }}" target="_blank" rel="noopener" aria-label="Open figure: {{ h.title }}">
+        <img src="{{ h.image | relative_url }}" alt="{{ h.alt }}" loading="lazy" decoding="async">
+      </a>
+      <div class="hl-body">
+        <span class="hl-tag">{{ h.tag }}</span>
+        <h3 class="hl-title">{{ h.title }}</h3>
+        <p class="hl-text">{{ h.text }}</p>
+        <div class="hl-links">
+          <span class="hl-ref">{{ h.ref }}</span>
+          {% for l in h.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endfor %}
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="hl-note">Figures from the papers listed. Click a figure to enlarge it. Full list on the <a href="{{ '/publications/' | relative_url }}">publications</a> page.</p>
+</section>
+
+<section class="collab" aria-label="Collaborations">
+  <p class="hl-kicker">Collaborations</p>
+  <div class="collab-list">
+    <a class="collab-pill" href="https://www.isas.jaxa.jp/en/missions/spacecraft/future/litebird.html" target="_blank" rel="noopener">LiteBIRD</a>
+    <a class="collab-pill" href="https://research.iac.es/proyecto/quijote/" target="_blank" rel="noopener">QUIJOTE</a>
+    <span class="collab-pill">FOSSIL</span>
+    <span class="collab-pill">CMB-Bhārat</span>
+  </div>
+</section>

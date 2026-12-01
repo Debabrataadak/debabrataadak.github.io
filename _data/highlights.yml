@@ -1,0 +1,91 @@
+# Research highlights shown on the home page (see _includes/highlights.html).
+# To add one: copy a block, put the figure in assets/images/highlights/, and edit the text.
+# Figures are taken from the corresponding papers.
+
+- tag: "Cosmic birefringence"
+  title: "Weighing an axion-like field with ACT DR6"
+  image: /assets/images/highlights/axion.webp
+  alt: "Posterior on the axion-like field mass from ACT DR6 EB and TB spectra"
+  text: >-
+    If an ultralight axion-like field twists the polarisation of CMB light, how much of the twist has
+    happened by recombination depends on the field's mass. Fitting templates for 216 masses to the ACT DR6
+    EB and TB spectra, I find that light fields act like a constant rotation, while masses for which the
+    field crosses zero during recombination are ruled out.
+  ref: "Adak 2026, submitted to PRD"
+  links:
+    - label: "arXiv:2611.37678"
+      url: https://arxiv.org/abs/2611.37678
+
+- tag: "Recombination"
+  title: "Timing the birth of atoms with Rayleigh scattering"
+  image: /assets/images/highlights/rayleigh.webp
+  alt: "Visibility functions for Thomson and Rayleigh scattering at 321 and 799 GHz"
+  text: >-
+    As the first atoms form they scatter CMB photons, more strongly at higher frequencies, so
+    high-frequency light decouples slightly later. Future experiments can use this as a stopwatch for
+    recombination, sharpening tests of a varying electron mass or fine-structure constant, which are
+    proposed solutions to the Hubble tension.
+  ref: "Adak et al. 2026, submitted to JCAP"
+  links:
+    - label: "arXiv:2611.17209"
+      url: https://arxiv.org/abs/2611.17209
+
+- tag: "Machine learning"
+  title: "Deep Needlet: a neural network that cleans the sky"
+  image: /assets/images/highlights/needlet.webp
+  alt: "Full-sky CMB map recovered from Planck data with the Deep Needlet network"
+  text: >-
+    A convolutional neural network working on spherical wavelets (needlets) removes the non-Gaussian
+    Galactic contamination that linear methods miss, leaving smaller residuals than the standard NILC
+    method in simulations. Shown: the CMB recovered from Planck data.
+  ref: "Adak 2025, JCAP 08, 058"
+  links:
+    - label: "JCAP"
+      url: https://doi.org/10.1088/1475-7516/2025/08/058
+    - label: "arXiv:2501.07469"
+      url: https://arxiv.org/abs/2501.07469
+
+- tag: "Galactic foregrounds"
+  title: "Mapping synchrotron emission with QUIJOTE"
+  image: /assets/images/highlights/synchrotron.webp
+  alt: "Synchrotron spectral index map from QUIJOTE MFI, WMAP and Planck"
+  text: >-
+    Combining QUIJOTE's 10–40 GHz maps from Tenerife with WMAP and Planck in a semi-blind
+    component-separation method, I measured how the spectrum of synchrotron emission from cosmic-ray
+    electrons varies across the sky.
+  ref: "Adak et al. 2026, A&A 707, A282"
+  links:
+    - label: "A&A"
+      url: https://doi.org/10.1051/0004-6361/202557772
+    - label: "arXiv:2510.17761"
+      url: https://arxiv.org/abs/2510.17761
+
+- tag: "Bayesian inference"
+  title: "Dust emissivity and the cosmic infrared background"
+  image: /assets/images/highlights/emissivity.webp
+  alt: "Map of the dust emissivity at high Galactic latitude"
+  text: >-
+    Using Hamiltonian Monte Carlo on the correlation between dust and neutral gas over about
+    6300 square degrees, we mapped the dust emissivity and produced Galaxy-cleaned maps of the cosmic
+    infrared background, the combined glow of all star-forming galaxies.
+  ref: "Adak et al. 2024, MNRAS 531, 4876"
+  links:
+    - label: "MNRAS"
+      url: https://doi.org/10.1093/mnras/stae1365
+    - label: "arXiv:2310.01062"
+      url: https://arxiv.org/abs/2310.01062
+
+- tag: "Interstellar medium"
+  title: "A physical model of polarised dust"
+  image: /assets/images/highlights/hiphases.webp
+  alt: "21-cm column density maps of the cold, unstable and warm neutral medium"
+  text: >-
+    Dust at high Galactic latitude is mixed with neutral hydrogen, which radio telescopes map in the
+    21-cm line. Modelling dust in the cold, unstable and warm phases of the interstellar medium, I built
+    a model that reproduces the main statistics of the dust polarisation seen by Planck at 353 GHz.
+  ref: "Adak et al. 2020, A&A 640, A100"
+  links:
+    - label: "A&A"
+      url: https://doi.org/10.1051/0004-6361/201936124
+    - label: "arXiv:1906.07445"
+      url: https://arxiv.org/abs/1906.07445

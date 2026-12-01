@@ -40,3 +40,5 @@ excerpt: >
     </p>
   </div>
 ---
+
+{% include highlights.html %}

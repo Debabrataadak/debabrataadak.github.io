@@ -4,7 +4,7 @@ minimal_mistakes_skin: "dark"
 title: ""  # keeps the name out of the top nav bar
 title_separator: "-"
 name: ""   # Also blank to avoid default fallback
-description: "Postdoctoral researcher at the IAC working on CMB foregrounds, component separation, Bayesian inference and cosmic birefringence"
+description: "Cosmologist at the IAC using the Cosmic Microwave Background to test inflation, cosmic birefringence and recombination"
 url: "https://debabrataadak.github.io"
 baseurl: ""  # Required for GitHub user site
 repository: "Debabrataadak/debabrataadak.github.io"
@@ -12,7 +12,7 @@ repository: "Debabrataadak/debabrataadak.github.io"
 author:
   name: "Debabrata Adak"
   avatar: "/assets/images/profile.jpg"
-  bio: "Postdoc at IAC working on CMB foregrounds, component separation and cosmic birefringence."
+  bio: "Postdoc at the IAC, Tenerife, using the CMB to test inflation, cosmic birefringence and recombination, and clearing the Galactic foregrounds that hide them."
   location: "Tenerife, Spain"
   links:
     - label: "ORCID"

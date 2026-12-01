@@ -5,14 +5,18 @@ permalink: /research/
 author_profile: true
 ---
 
-My research centres on the Cosmic Microwave Background (CMB) and on extracting clean cosmological signals from
-multi-frequency sky observations. A large part of my work is about understanding and removing Galactic
-foregrounds (thermal dust, synchrotron and anomalous microwave emission) so that faint signals such as primordial
-*B*-modes and parity-violating *EB* correlations can be measured reliably.
+My research uses the Cosmic Microwave Background (CMB) to test the physics of different cosmic epochs:
+**inflation**, through the primordial *B*-modes left by gravitational waves; **new parity-violating physics**,
+through cosmic birefringence and ultralight axion-like fields; and **recombination**, through Rayleigh
+scattering and its link to the Hubble tension. All of these signals are buried under microwave emission from
+our own Galaxy, so a large part of my work is about modelling and removing Galactic foregrounds with physical
+models, Bayesian inference and machine learning.
 
 ### Current themes
 
 - **Cosmic birefringence & axion-like fields:** constraining parity-violating signals in CMB polarization, e.g. the mass of an axion-like field with ACT DR6 polarization spectra.
+- **Recombination & Rayleigh scattering:** using the frequency dependence of Rayleigh scattering as a probe of recombination physics, such as a varying electron mass or fine-structure constant.
+- **Reionization:** model-independent reconstruction of the UV luminosity function and the reionization history from Hubble, JWST and Planck data.
 - **Component separation:** parametric, blind and hybrid (moment expansion + constrained ILC) methods, and deep-learning approaches such as *Deep Needlet*.
 - **Galactic foregrounds:** dust polarization modelling using HI data, dust emissivity at sub-mm frequencies, synchrotron spectral index and AME with QUIJOTE.
 - **Bayesian inference:** Hamiltonian Monte Carlo and end-to-end Bayesian analysis (Cosmoglobe) for next-generation experiments.

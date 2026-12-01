@@ -22,13 +22,7 @@ $border-radius: 14px;
    ========================= */
 html, body { min-height: 100%; height: 100%; }
 body {
-  /* deep-space gradient with faint warm/cool CMB-like glows */
-  background:
-    radial-gradient(ellipse at 15% 20%, rgba(214, 110, 60, .22), transparent 55%),
-    radial-gradient(ellipse at 85% 75%, rgba(60, 120, 214, .25), transparent 55%),
-    radial-gradient(ellipse at 50% 110%, rgba(140, 70, 180, .18), transparent 60%),
-    linear-gradient(160deg, #070b16 0%, #0d1424 50%, #080a12 100%);
-  background-attachment: fixed;
+  background: #050816;
   background-color: #080a12;
   color: #e9ecf1;
   margin: 0;
@@ -203,7 +197,14 @@ html { background: transparent !important; }
 /* =========================
    Responsive tweaks
    ========================= */
-@media (max-width: 768px) { body { background-attachment: scroll; } }
+/* Simulated CMB sky (CAMB + healpy) as a fixed layer behind everything.
+   A fixed pseudo-element works on phones too, unlike background-attachment: fixed. */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(4, 7, 18, .40) 0%, rgba(4, 7, 18, .62) 60%, rgba(4, 7, 18, .78) 100%),
+    url("{{ '/assets/images/cmb-sky-bg.jpg' | relative_url }}") center / cover no-repeat;
+}
 @media (min-width: 1100px) { .page .page__inner-wrap { padding: 1.75rem 2rem; } }
 
 
@@ -224,3 +225,97 @@ html { background: transparent !important; }
    for a table of contents, which these pages don't use. */
 .layout--single .page { padding-right: 0 !important; }
 .layout--single .page .page__inner-wrap { max-width: none !important; width: 100%; }
+
+
+/* =========================================================
+   CMB look: full-sky map glowing behind the home-page photo
+   ========================================================= */
+.hero-center { position: relative; isolation: isolate; }
+.hero-center::before {
+  content: "";
+  position: absolute; z-index: -1;
+  top: -30px; left: 50%; transform: translateX(-50%);
+  width: min(980px, 96vw); aspect-ratio: 2 / 1;
+  background: url("{{ '/assets/images/cmb-fullsky.webp' | relative_url }}") center / contain no-repeat;
+  opacity: .5;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 35%, transparent 72%);
+          mask-image: radial-gradient(ellipse at center, #000 35%, transparent 72%);
+  animation: cmb-drift 40s ease-in-out infinite alternate;
+}
+@keyframes cmb-drift { from { transform: translateX(-50%) scale(1); } to { transform: translateX(-50%) scale(1.06); } }
+@media (prefers-reduced-motion: reduce) { .hero-center::before { animation: none; } }
+.hero-center h1 { text-shadow: 0 2px 18px rgba(0,0,0,.65); }
+.hero-center p, .hero-center .hero-role { text-shadow: 0 1px 10px rgba(0,0,0,.7); }
+
+/* Inner-page cards: a bit more opaque now that the background is busier */
+.layout--single .page .page__inner-wrap,
+.archive > .page .page__inner-wrap {
+  background: rgba(6, 10, 24, .74) !important;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+/* Sidebar: one clean card instead of three nested boxes */
+.layout--single .sidebar {
+  background: rgba(6, 10, 24, .74) !important; border: 1px solid rgba(255,255,255,.08) !important;
+  border-radius: 16px; padding: 1.2rem 1rem !important;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.layout--single .sidebar .author__content,
+.layout--single .sidebar .author__urls-wrapper {
+  background: transparent !important; border: 0 !important; box-shadow: none !important;
+}
+
+/* =========================
+   Research highlights (home)
+   ========================= */
+.layout--splash #main { max-width: 1240px; }
+.highlights { max-width: 1180px; margin: 3.5rem auto 1rem; padding: 0 1rem; }
+.hl-kicker { text-align: center; text-transform: uppercase; letter-spacing: .18em; font-size: .78rem; font-weight: 700; color: #ffb257; margin: 0 0 .3rem; }
+.page__content h2.hl-heading { text-align: center; font-size: 2rem; margin: 0 0 .4rem; padding: 0; border: 0; color: #fff; }
+.page__content .hl-sub { text-align: center; color: #b9c3d6; max-width: 640px; margin: 0 auto 2rem; font-size: 1rem; }
+.page__content .hl-kicker { margin: 0 0 .3rem; }
+.highlights .header-link, .collab .header-link { display: none !important; }
+.hl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1.5rem; }
+.hl-card {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: rgba(8, 12, 28, .78);
+  border: 1px solid rgba(255,255,255,.09); border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.hl-card:hover { transform: translateY(-4px); border-color: rgba(255,178,87,.5); box-shadow: 0 16px 40px rgba(0,0,0,.5); }
+.page__content .hl-fig {
+  display: flex; align-items: center; justify-content: center;
+  height: 240px; padding: 12px; background: #fff; text-decoration: none;
+}
+.hl-fig img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform .3s ease; }
+.hl-card:hover .hl-fig img { transform: scale(1.03); }
+.hl-body { display: flex; flex-direction: column; flex: 1; padding: 1.1rem 1.25rem 1.3rem; }
+.hl-tag { font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #ffb257; }
+.page__content h3.hl-title { font-size: 1.15rem; line-height: 1.3; margin: .35rem 0 .6rem; padding: 0; color: #fff; }
+.page__content .hl-text { flex: 1; font-size: .92rem; line-height: 1.6; color: #c8d1e1; margin: 0; }
+.hl-links { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: 1rem; font-size: .8rem; }
+.hl-ref { color: #8ea2c2; margin-right: .25rem; }
+.page__content .hl-links a {
+  color: #8fd0ff; text-decoration: none; white-space: nowrap;
+  border: 1px solid rgba(143,208,255,.35); border-radius: 999px; padding: .12rem .6rem;
+  transition: background .15s ease, color .15s ease;
+}
+.page__content .hl-links a:hover { background: rgba(143,208,255,.15); color: #fff; text-decoration: none; }
+.page__content .hl-note { text-align: center; font-size: .82rem; color: #8ea2c2; margin-top: 1.4rem; }
+
+/* Collaborations strip */
+.collab { text-align: center; margin: 2.5rem auto 3rem; padding: 0 1rem; }
+.collab-list { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; margin-top: .6rem; }
+.page__content .collab-pill {
+  display: inline-block; padding: .5rem 1.15rem; border-radius: 999px;
+  font-weight: 600; letter-spacing: .04em; color: #e9ecf1; text-decoration: none;
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16);
+}
+.page__content a.collab-pill:hover { border-color: rgba(255,178,87,.6); color: #fff; text-decoration: none; }
+
+@media (max-width: 600px) {
+  .hl-grid { grid-template-columns: 1fr; }
+  .page__content .hl-fig { height: 210px; }
+  .page__content h2.hl-heading { font-size: 1.6rem; }
+}
