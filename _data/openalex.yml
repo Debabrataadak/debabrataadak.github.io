@@ -1,0 +1,19 @@
+# Citation metrics on the Publications page are computed live from OpenAlex.
+# author: your OpenAlex author ID (found via ORCID 0000-0002-9182-7358).
+# exclude: OpenAlex work IDs that belong to a different Debabrata Adak
+#          (dark-energy papers 2011-2021 merged into this profile by OpenAlex).
+#          To hide another wrong paper, add its W... ID here.
+author: A5102828388
+first_year: 2019
+exclude:
+  - W2951669434   # Reconstructing the EoS ... dark energy (arXiv 2011)
+  - W2280170437   # Quintom scalar field (2011)
+  - W1964395479   # Reconstructing the EoS ... (J. Phys. Conf. Ser. 2012)
+  - W2118614010   # Late-time acceleration in a slow-moving Galileon field (2013)
+  - W2146649674   # Generalizing thawing dark energy models (2013)
+  - W2092821763   # Viable dark energy models using pNGBs (2014)
+  - W2771713107   # Studying dark energy ... (Shodhganga thesis 2015)
+  - W2527900454   # Bounce and collapse in the slotheonic universe (2017)
+  - W2924296315   # Dark energy perturbations for Slotheon field (2020)
+  - W3042750461   # Einstein Yang Mills Higgs dark energy (2020)
+  - W3160681242   # Dark energy perturbation in Slotheon model (2021)

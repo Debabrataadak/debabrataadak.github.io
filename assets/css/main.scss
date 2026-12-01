@@ -297,3 +297,35 @@ body::before {
   .page__content .hl-fig { height: 210px; }
   .page__content h2.hl-heading { font-size: 1.6rem; }
 }
+
+/* ---- Citation metrics (Publications page, live from OpenAlex) ---- */
+.cm { margin: 2rem 0 2.5rem; }
+.cm[hidden] { display: none; }
+.page__content .cm .header-link { display: none !important; }
+.cm-grid { display: grid; grid-template-columns: minmax(180px, 230px) 1fr; gap: 1.25rem; margin-top: 1.25rem; }
+.cm-stats { display: grid; gap: .75rem; }
+.cm-stat, .cm-chart {
+  background: rgba(8, 12, 28, .78); border: 1px solid rgba(255,255,255,.09); border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+.cm-stat { display: flex; align-items: baseline; justify-content: space-between; padding: .9rem 1.2rem; }
+.cm-num { font-size: 2rem; font-weight: 700; color: #fff; line-height: 1; font-variant-numeric: tabular-nums; }
+.cm-lbl { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #ffb257; }
+.cm-chart { padding: 1rem 1.25rem .8rem; display: flex; flex-direction: column; }
+.page__content .cm-chart-title { margin: 0 0 .6rem; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8ea2c2; }
+.cm-bars { flex: 1; min-height: 190px; display: flex; align-items: stretch; gap: .5rem; }
+.cm-col { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-width: 0; }
+.cm-bar { width: 100%; max-width: 46px; border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #ffb257, #e04a1f); }
+.cm-now .cm-bar { background: repeating-linear-gradient(135deg, #ffb257 0 6px, #f08a3a 6px 12px); opacity: .85; }
+.cm-val { font-size: .78rem; color: #e8edf5; margin-bottom: .25rem; font-variant-numeric: tabular-nums; }
+.cm-yr { font-size: .75rem; color: #8ea2c2; margin-top: .35rem; }
+.page__content .cm-note { margin: .8rem 0 0; font-size: .8rem; color: #8ea2c2; text-align: right; }
+@media (max-width: 640px) {
+  .cm-grid { grid-template-columns: 1fr; }
+  .cm-stats { grid-template-columns: repeat(3, 1fr); }
+  .cm-stat { flex-direction: column; align-items: center; gap: .35rem; padding: .8rem .4rem; }
+  .cm-num { font-size: 1.6rem; }
+  .cm-lbl { font-size: .62rem; letter-spacing: .08em; }
+  .cm-bars { gap: .3rem; min-height: 160px; }
+  .page__content .cm-note { text-align: left; }
+}

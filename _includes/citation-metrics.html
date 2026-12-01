@@ -1,0 +1,51 @@
+<section class="cm" id="citation-metrics" hidden aria-labelledby="cm-title">
+  <p class="hl-kicker">Impact</p>
+  <h2 id="cm-title" class="hl-heading">Citation metrics</h2>
+  <div class="cm-grid">
+    <div class="cm-stats">
+      <div class="cm-stat"><span class="cm-num" data-k="cites">–</span><span class="cm-lbl">Citations</span></div>
+      <div class="cm-stat"><span class="cm-num" data-k="h">–</span><span class="cm-lbl">h-index</span></div>
+      <div class="cm-stat"><span class="cm-num" data-k="i10">–</span><span class="cm-lbl">i10-index</span></div>
+    </div>
+    <div class="cm-chart">
+      <p class="cm-chart-title">Citations per year</p>
+      <div class="cm-bars" role="img" aria-label="Bar chart of citations per year"></div>
+    </div>
+  </div>
+  <p class="cm-note">Live from <a href="https://openalex.org/authors/{{ site.data.openalex.author }}" target="_blank" rel="noopener">OpenAlex</a>; usually lower than Google Scholar. <span class="cm-year-note"></span></p>
+</section>
+<script>
+(function () {
+  var cfg = {{ site.data.openalex | jsonify }};
+  var box = document.getElementById('citation-metrics');
+  if (!box || !window.fetch) return;
+  var url = 'https://api.openalex.org/works?filter=author.id:' + cfg.author +
+            '&per-page=200&select=id,cited_by_count,counts_by_year';
+  fetch(url).then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) {
+    var skip = {}; (cfg.exclude || []).forEach(function (w) { skip[w] = 1; });
+    var works = d.results.filter(function (w) { return !skip[w.id.split('/').pop()]; });
+    var cites = works.map(function (w) { return w.cited_by_count; }).sort(function (a, b) { return b - a; });
+    var total = cites.reduce(function (s, c) { return s + c; }, 0);
+    var h = 0; while (h < cites.length && cites[h] >= h + 1) h++;
+    var i10 = cites.filter(function (c) { return c >= 10; }).length;
+    var now = new Date().getFullYear(), first = cfg.first_year || now - 7, per = {};
+    for (var y = first; y <= now; y++) per[y] = 0;
+    works.forEach(function (w) { (w.counts_by_year || []).forEach(function (c) {
+      if (c.year in per) per[c.year] += c.cited_by_count; }); });
+    var vals = {cites: total, h: h, i10: i10};
+    box.querySelectorAll('.cm-num').forEach(function (el) { el.textContent = vals[el.dataset.k]; });
+    var max = Math.max.apply(null, Object.keys(per).map(function (k) { return per[k]; })) || 1;
+    var bars = box.querySelector('.cm-bars');
+    Object.keys(per).forEach(function (yr) {
+      var v = per[yr], col = document.createElement('div');
+      col.className = 'cm-col' + (+yr === now ? ' cm-now' : '');
+      col.title = yr + ': ' + v + ' citations' + (+yr === now ? ' (so far)' : '');
+      col.innerHTML = '<span class="cm-val">' + v + '</span><span class="cm-bar" style="height:' +
+        Math.max(2, Math.round(100 * v / max)) + '%"></span><span class="cm-yr">' + "’" + String(yr).slice(2) + '</span>';
+      bars.appendChild(col);
+    });
+    box.querySelector('.cm-year-note').textContent = now + ' counts the year so far.';
+    box.hidden = false;
+  }).catch(function () { /* leave the section hidden if OpenAlex is unreachable */ });
+})();
+</script>
