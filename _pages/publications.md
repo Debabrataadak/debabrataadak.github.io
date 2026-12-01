@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-[Download publication list (PDF)](/assets/files/Debabrata_Adak_publications.pdf){: .btn .btn--primary}
+[Download publication list (PDF)](/assets/files/Debabrata_Adak_publication_list.pdf){: .btn .btn--primary}
 [NASA/ADS library](https://ui.adsabs.harvard.edu/search/q=docs%28library%2FoI8fDWU5RgmXjvld9Vzj-Q%29&sort=date%20desc%2C%20bibcode%20desc&p_=0){: .btn .btn--primary}
 [Google Scholar](https://scholar.google.com/citations?user=sRzvLeQAAAAJ&hl=en){: .btn .btn--primary}
 [ORCID](https://orcid.org/0000-0002-9182-7358){: .btn .btn--primary}
