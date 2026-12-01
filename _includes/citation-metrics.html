@@ -12,7 +12,7 @@
       <div class="cm-bars" role="img" aria-label="Bar chart of citations per year"></div>
     </div>
   </div>
-  <p class="cm-note">Live from <a href="https://openalex.org/authors/{{ site.data.openalex.author }}" target="_blank" rel="noopener">OpenAlex</a>; usually lower than Google Scholar. <span class="cm-year-note"></span></p>
+  <p class="cm-note">Live from <a href="https://openalex.org/authors/{{ site.data.openalex.author }}" target="_blank" rel="noopener">OpenAlex</a>.</p>
 </section>
 <script>
 (function () {
@@ -44,7 +44,6 @@
         Math.max(2, Math.round(100 * v / max)) + '%"></span><span class="cm-yr">' + "’" + String(yr).slice(2) + '</span>';
       bars.appendChild(col);
     });
-    box.querySelector('.cm-year-note').textContent = now + ' counts the year so far.';
     box.hidden = false;
   }).catch(function () { /* leave the section hidden if OpenAlex is unreachable */ });
 })();
