@@ -24,7 +24,7 @@ expansion of foreground spectral properties with the constrained ILC.
 ### Dust polarization simulations over the diffuse ISM
 Simulated dust polarization maps built from HI 21-cm column-density maps of the cold, unstable and warm neutral
 medium together with a phenomenological Galactic magnetic field model.
-[[Realizations](https://github.com/Debabrataadak/Dust-polarization)]
+[[GitHub](https://github.com/Debabrataadak/Dust-polarization)]
 [[Paper](https://www.aanda.org/articles/aa/abs/2020/08/aa36124-19/aa36124-19.html)]
 
 ### Dust emissivity, CIB residuals and masks
