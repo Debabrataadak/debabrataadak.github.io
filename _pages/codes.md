@@ -7,7 +7,7 @@ author_profile: true
 
 ## Codes
 
-### CAMBER: CAMB with evolving rotation
+### CAMBER: CAMB with Evolving Rotation
 A modified version of CAMB that computes CMB power spectra (TT, EE, BB, TE, EB, TB, unlensed or lensed) in the
 presence of cosmic birefringence. The rotation angle can be constant or vary with time, &beta;(z), as when it is
 produced by an ultralight axion-like field that evolves during recombination; a built-in solver gives &beta;(z)
