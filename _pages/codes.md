@@ -7,6 +7,13 @@ author_profile: true
 
 ## Codes
 
+### CAMBER: CAMB with evolving rotation
+A modified version of CAMB that computes CMB power spectra (TT, EE, BB, TE, EB, TB, unlensed or lensed) in the
+presence of cosmic birefringence. The rotation angle can be constant or vary with time, &beta;(z), as when it is
+produced by an ultralight axion-like field that evolves during recombination; a built-in solver gives &beta;(z)
+for a field of any mass.
+[[GitHub](https://github.com/Debabrataadak/CAMBER)] [[Paper](https://arxiv.org/abs/2611.37678)]
+
 ### Dust emissivity with Hamiltonian Monte Carlo
 A Python code to estimate the 3D spectral properties of dust in the diffuse ISM using Hamiltonian Monte Carlo
 sampling. It helps disentangle Galactic dust from the cosmic infrared background (CIB) in CMB-subtracted maps.
